@@ -15,13 +15,13 @@ Three versions tailored for different contexts. Replace all [PLACEHOLDERS] with 
 
 > Hi [Recruiter Name],
 >
-> I'm [Your Name], a mobile developer based in Kuwait. I recently built **Shifaa** — an AI-powered healthcare platform using React Native, TypeScript, and OpenAI GPT-4o that serves as an Arabic-first medical assistant with intelligent symptom analysis. The app includes 25+ screens, emergency detection, and Kuwaiti dialect understanding. I'd welcome the opportunity to bring this kind of product-building experience to your team.
+> I'm Melissa Mahfouf, a mobile developer based in Kuwait. I recently built **Shifaa** — an AI-powered healthcare platform using React Native, TypeScript, and OpenAI GPT-4o that serves as an Arabic-first medical assistant with intelligent symptom analysis. The app includes 25+ screens, emergency detection, and Kuwaiti dialect understanding. I'd welcome the opportunity to bring this kind of product-building experience to your team.
 >
 > **Live demo**: [VIDEO_LINK]
 > **Source code**: [GITHUB_LINK]
 >
 > Best regards,
-> [Your Name]
+> Melissa Mahfouf
 > [Your Phone] · [Your LinkedIn]
 
 ---
@@ -36,7 +36,7 @@ Three versions tailored for different contexts. Replace all [PLACEHOLDERS] with 
 
 > Hi [Recruiter Name],
 >
-> I'm [Your Name], a full-stack mobile developer in Kuwait. I wanted to share a project I've been working on that demonstrates my skills in cross-platform mobile development, AI integration, and Arabic-first product design.
+> I'm Melissa Mahfouf, a full-stack mobile developer in Kuwait. I wanted to share a project I've been working on that demonstrates my skills in cross-platform mobile development, AI integration, and Arabic-first product design.
 >
 > **Shifaa** (شفاء) is a healthcare platform built with React Native (Expo SDK 54), TypeScript 5.9, and OpenAI GPT-4o. It features an AI medical assistant ("Dr. Shifaa") that understands Kuwaiti dialect, performs intelligent symptom triage, and detects medical emergencies in real-time — all before any API call. The app spans 25+ production-quality screens including appointment booking, medication tracking, family health management, and an emergency SOS system. The codebase is 50,000+ lines with Zustand state management, biometric authentication, encrypted storage, and comprehensive Arabic localization (180+ strings). I designed every layer from the NLP pipeline to the UI.
 >
@@ -49,7 +49,7 @@ Three versions tailored for different contexts. Replace all [PLACEHOLDERS] with 
 > Thank you for your time.
 >
 > Best regards,
-> [Your Name]
+> Melissa Mahfouf
 > [Your Phone] · [Your Email] · [Your LinkedIn]
 
 ---
@@ -64,7 +64,7 @@ Three versions tailored for different contexts. Replace all [PLACEHOLDERS] with 
 
 > Hi [Recruiter Name],
 >
-> I'm [Your Name], a passionate mobile developer based in Kuwait seeking a role where I can build impactful products. I recently completed a significant portfolio project that I believe demonstrates senior-level engineering skills, and I wanted to share it with you.
+> I'm Melissa Mahfouf, a passionate mobile developer based in Kuwait seeking a role where I can build impactful products. I recently completed a significant portfolio project that I believe demonstrates senior-level engineering skills, and I wanted to share it with you.
 >
 > **Shifaa** (شفاء — Arabic for "healing") is an AI-powered healthcare platform I designed and built from the ground up over 12+ weeks. It targets the Kuwaiti market with an Arabic-first approach rarely seen in health tech. Here are the highlights:
 >
@@ -94,9 +94,9 @@ Three versions tailored for different contexts. Replace all [PLACEHOLDERS] with 
 > Thank you for considering my application. I look forward to hearing from you.
 >
 > Best regards,
-> **[Your Name]**
+> **Melissa Mahfouf**
 > Mobile Developer · Kuwait
-> 📧 [your.email@example.com]
+> 📧 [melissamahfouf6@gmail.com]
 > 💼 [LinkedIn Profile]
 > 🐙 [GitHub Profile]
 

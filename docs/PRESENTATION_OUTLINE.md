@@ -9,7 +9,7 @@ Slide-by-slide outline for a Google Slides / PowerPoint presentation (10–12 sl
 **Content:**
 - 🏥 شفاء | Shifaa
 - AI-Powered Healthcare Platform for Kuwait
-- [Your Name] — Mobile Developer
+- Melissa Mahfouf — Mobile Developer
 - [Date]
 
 **Visual**: Gradient blue-to-purple background, app icon, subtitle in Arabic and English
@@ -187,7 +187,7 @@ Slide-by-slide outline for a Google Slides / PowerPoint presentation (10–12 sl
   - 🎬 Video: [VIDEO_LINK]
   - 🌐 Portfolio: [PORTFOLIO_LINK]
 - Contact:
-  - [Your Name]
+  - Melissa Mahfouf
   - [Email]
   - [LinkedIn]
   - [Phone]

@@ -15,7 +15,7 @@
 
 <br />
 
-[📱 Download APK](DOWNLOAD_LINK) · [🎬 Watch Demo](VIDEO_LINK) · [📖 Documentation](docs/) · [🐛 Report Bug](https://github.com/YOUR_GITHUB_USERNAME/shifaa/issues)
+[📱 Download APK](DOWNLOAD_LINK) · [🎬 Watch Demo](VIDEO_LINK) · [📖 Documentation](docs/) · [🐛 Report Bug](https://github.com/melissamahfouf6-droid/shifaa/issues)
 
 <br />
 
@@ -242,7 +242,7 @@ Shifaa is an all-in-one healthcare companion that:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_GITHUB_USERNAME/shifaa.git
+git clone https://github.com/melissamahfouf6-droid/shifaa.git
 cd shifaa
 
 # 2. Install dependencies
@@ -513,11 +513,11 @@ Distributed under the **MIT License**. See [LICENSE](LICENSE) for details.
 
 ## 📬 Contact
 
-**[Your Name]** — Full-Stack Mobile Developer
+**Melissa Mahfouf** — Full-Stack Mobile Developer
 
-- 📧 Email: [your.email@example.com](mailto:your.email@example.com)
-- 💼 LinkedIn: [linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com/in/YOUR_LINKEDIN)
-- 🐙 GitHub: [github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
+- 📧 Email: [melissamahfouf6@gmail.com](mailto:melissamahfouf6@gmail.com)
+- 💼 LinkedIn: [linkedin.com/in/melissa-mahfouf](https://linkedin.com/in/melissa-mahfouf)
+- 🐙 GitHub: [github.com/melissamahfouf6-droid](https://github.com/melissamahfouf6-droid)
 - 📍 Location: Kuwait
 
 ---
@@ -526,7 +526,7 @@ Distributed under the **MIT License**. See [LICENSE](LICENSE) for details.
 
 ### ⭐ If this project helped or inspired you, give it a star!
 
-**Built with ❤️ in Kuwait 🇰🇼**
+**Built with ❤️ in Kuwait 🇰🇼 by Melissa Mahfouf**
 
 <br />
 

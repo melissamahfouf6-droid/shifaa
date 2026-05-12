@@ -66,7 +66,7 @@ gh repo create shifaa --public --source=. --remote=origin --push \
 # 5. Create repository
 
 # Then link and push:
-git remote add origin https://github.com/YOUR_USERNAME/shifaa.git
+git remote add origin https://github.com/melissamahfouf6-droid/shifaa.git
 git push -u origin main
 ```
 
@@ -107,7 +107,7 @@ The first public release of Shifaa — AI-powered healthcare platform for Kuwait
 Download the APK below and install on your Android device.
 
 ### Getting Started
-See [README.md](https://github.com/YOUR_USERNAME/shifaa#-getting-started) for setup instructions."
+See [README.md](https://github.com/melissamahfouf6-droid/shifaa#-getting-started) for setup instructions."
 ```
 
 ### Attach APK to Release (after building)
@@ -183,10 +183,10 @@ git push origin v1.1.0
 After your repo is public, these badges will auto-populate. Add them to the top of your README:
 
 ```markdown
-[![GitHub stars](https://img.shields.io/github/stars/YOUR_USERNAME/shifaa?style=social)](https://github.com/YOUR_USERNAME/shifaa)
-[![GitHub forks](https://img.shields.io/github/forks/YOUR_USERNAME/shifaa?style=social)](https://github.com/YOUR_USERNAME/shifaa)
-[![GitHub issues](https://img.shields.io/github/issues/YOUR_USERNAME/shifaa)](https://github.com/YOUR_USERNAME/shifaa/issues)
-[![Download APK](https://img.shields.io/github/v/release/YOUR_USERNAME/shifaa?label=Download%20APK&style=for-the-badge)](https://github.com/YOUR_USERNAME/shifaa/releases/latest)
+[![GitHub stars](https://img.shields.io/github/stars/melissamahfouf6-droid/shifaa?style=social)](https://github.com/melissamahfouf6-droid/shifaa)
+[![GitHub forks](https://img.shields.io/github/forks/melissamahfouf6-droid/shifaa?style=social)](https://github.com/melissamahfouf6-droid/shifaa)
+[![GitHub issues](https://img.shields.io/github/issues/melissamahfouf6-droid/shifaa)](https://github.com/melissamahfouf6-droid/shifaa/issues)
+[![Download APK](https://img.shields.io/github/v/release/melissamahfouf6-droid/shifaa?label=Download%20APK&style=for-the-badge)](https://github.com/melissamahfouf6-droid/shifaa/releases/latest)
 ```
 
 ---

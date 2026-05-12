@@ -23,7 +23,7 @@ Thank you for your interest in contributing to Shifaa! This document provides gu
 
 ```bash
 # Fork the repo on GitHub, then:
-git clone https://github.com/YOUR_USERNAME/shifaa.git
+git clone https://github.com/melissamahfouf6-droid/shifaa.git
 cd shifaa
 npm install
 npx expo start
@@ -86,7 +86,7 @@ refactor: simplify emergency detection logic
 
 ## 📞 Questions?
 
-Open an issue or reach out via email at [your.email@example.com](mailto:your.email@example.com).
+Open an issue or reach out via email at [melissamahfouf6@gmail.com](mailto:melissamahfouf6@gmail.com).
 
 ---
 
