@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shifaa | شفاء — AI Healthcare Platform for Kuwait</title>
+  <meta name="description" content="AI-powered healthcare appointment booking and telemedicine platform built for Kuwait. Arabic-first with intelligent symptom analysis.">
+  <style>
+    /* ─── Reset & Base ─── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #0F172A; background: #F8FAFC;
+      line-height: 1.7; overflow-x: hidden;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    /* ─── Utility ─── */
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 80px 0; }
+    .text-center { text-align: center; }
+    .badge {
+      display: inline-block; padding: 6px 16px; border-radius: 100px;
+      font-size: 0.8rem; font-weight: 600; letter-spacing: 0.5px;
+    }
+    .badge-blue { background: #E0F2FE; color: #0284C7; }
+
+    /* ─── Hero ─── */
+    .hero {
+      min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      background: linear-gradient(135deg, #0EA5E9 0%, #0369A1 50%, #7C3AED 100%);
+      color: #fff; text-align: center; position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; top: -50%; right: -50%;
+      width: 200%; height: 200%;
+      background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%);
+      animation: rotate 30s linear infinite;
+    }
+    @keyframes rotate { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .hero-content { position: relative; z-index: 1; max-width: 700px; }
+    .hero-emoji { font-size: 4rem; margin-bottom: 16px; display: block; }
+    .hero-title-ar { font-size: 4rem; font-weight: 800; margin-bottom: 8px; line-height: 1.2; }
+    .hero-title-en { font-size: 1.4rem; font-weight: 300; opacity: 0.9; margin-bottom: 16px; }
+    .hero-tagline { font-size: 1.15rem; opacity: 0.85; margin-bottom: 40px; max-width: 550px; margin-left: auto; margin-right: auto; }
+    .hero-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 14px 28px; border-radius: 12px; font-size: 1rem; font-weight: 600;
+      transition: all 0.3s ease; cursor: pointer; border: none;
+    }
+    .btn-primary { background: #fff; color: #0369A1; }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(0,0,0,0.2); }
+    .btn-outline { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.5); }
+    .btn-outline:hover { background: rgba(255,255,255,0.15); border-color: #fff; }
+    .hero-tech { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 32px; }
+    .hero-tech span {
+      background: rgba(255,255,255,0.15); padding: 6px 14px; border-radius: 100px;
+      font-size: 0.8rem; backdrop-filter: blur(4px);
+    }
+
+    /* ─── About ─── */
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; margin-top: 40px; }
+    .about-text h3 { font-size: 1.6rem; margin-bottom: 16px; color: #0369A1; }
+    .about-text p { color: #475569; margin-bottom: 12px; }
+    .about-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
+    .stat { text-align: center; padding: 16px; background: #fff; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); }
+    .stat-number { font-size: 1.8rem; font-weight: 800; color: #0284C7; }
+    .stat-label { font-size: 0.8rem; color: #64748B; }
+
+    /* ─── Features ─── */
+    .features-section { background: #fff; }
+    .section-header { text-align: center; margin-bottom: 48px; }
+    .section-header h2 { font-size: 2.2rem; font-weight: 800; margin-bottom: 12px; }
+    .section-header p { color: #64748B; font-size: 1.05rem; max-width: 600px; margin: 0 auto; }
+    .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+    .feature-card {
+      padding: 28px; border-radius: 16px; border: 1px solid #E2E8F0;
+      transition: all 0.3s ease; position: relative; overflow: hidden;
+    }
+    .feature-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); border-color: #0EA5E9; }
+    .feature-icon { font-size: 2.2rem; margin-bottom: 12px; display: block; }
+    .feature-card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 8px; }
+    .feature-card p { color: #64748B; font-size: 0.9rem; line-height: 1.6; }
+    .feature-badge {
+      position: absolute; top: 16px; left: 16px; background: #EDE9FE;
+      color: #7C3AED; padding: 3px 10px; border-radius: 100px; font-size: 0.7rem; font-weight: 600;
+    }
+
+    /* ─── Screenshots ─── */
+    .screenshots-section { background: linear-gradient(135deg, #F0F9FF 0%, #F5F3FF 100%); }
+    .screenshots-row {
+      display: flex; gap: 24px; justify-content: center; overflow-x: auto;
+      padding: 20px 0; scroll-snap-type: x mandatory;
+    }
+    .screenshot-item {
+      min-width: 220px; max-width: 240px; scroll-snap-align: center;
+      background: #fff; border-radius: 20px; padding: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease; text-align: center;
+    }
+    .screenshot-item:hover { transform: scale(1.03); }
+    .screenshot-placeholder {
+      background: linear-gradient(135deg, #E0F2FE, #EDE9FE); border-radius: 12px;
+      height: 380px; display: flex; align-items: center; justify-content: center;
+      font-size: 3rem;
+    }
+    .screenshot-item p { margin-top: 12px; font-weight: 600; font-size: 0.9rem; }
+
+    /* ─── Tech Stack ─── */
+    .tech-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 16px; margin-top: 40px; }
+    .tech-card {
+      text-align: center; padding: 20px 12px; background: #fff; border-radius: 12px;
+      border: 1px solid #E2E8F0; transition: all 0.3s ease;
+    }
+    .tech-card:hover { border-color: #0EA5E9; box-shadow: 0 4px 16px rgba(14,165,233,0.1); }
+    .tech-card .tech-icon { font-size: 2rem; margin-bottom: 8px; display: block; }
+    .tech-card .tech-name { font-weight: 600; font-size: 0.85rem; }
+    .tech-card .tech-detail { font-size: 0.75rem; color: #64748B; margin-top: 2px; }
+
+    /* ─── CTA ─── */
+    .cta-section {
+      background: linear-gradient(135deg, #0EA5E9 0%, #7C3AED 100%);
+      color: #fff; text-align: center;
+    }
+    .cta-section h2 { font-size: 2rem; margin-bottom: 12px; }
+    .cta-section p { opacity: 0.9; margin-bottom: 32px; max-width: 500px; margin-left: auto; margin-right: auto; }
+    .cta-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+
+    /* ─── Contact ─── */
+    .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; margin-top: 40px; }
+    .contact-card {
+      text-align: center; padding: 24px; background: #fff; border-radius: 16px;
+      border: 1px solid #E2E8F0; transition: all 0.3s ease;
+    }
+    .contact-card:hover { border-color: #0EA5E9; transform: translateY(-2px); }
+    .contact-icon { font-size: 2rem; margin-bottom: 8px; display: block; }
+    .contact-label { font-weight: 600; margin-bottom: 4px; }
+    .contact-value { color: #0284C7; font-size: 0.9rem; }
+
+    /* ─── Footer ─── */
+    footer {
+      text-align: center; padding: 24px; background: #0F172A; color: #94A3B8; font-size: 0.85rem;
+    }
+    footer a { color: #0EA5E9; }
+
+    /* ─── Animations ─── */
+    .fade-in { opacity: 0; transform: translateY(20px); transition: all 0.6s ease; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    /* ─── Responsive ─── */
+    @media (max-width: 768px) {
+      .hero-title-ar { font-size: 2.8rem; }
+      .hero-title-en { font-size: 1.1rem; }
+      .about-grid { grid-template-columns: 1fr; }
+      .about-stats { grid-template-columns: repeat(3, 1fr); }
+      .features-grid { grid-template-columns: 1fr; }
+      .section { padding: 60px 0; }
+      .section-header h2 { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="hero-content">
+      <span class="hero-emoji">🏥</span>
+      <h1 class="hero-title-ar">شفاء</h1>
+      <p class="hero-title-en">Shifaa — AI Healthcare Platform</p>
+      <p class="hero-tagline">منصة رعاية صحية ذكية مصممة للكويت — حجز مواعيد، مساعد ذكاء اصطناعي طبي، استشارات فيديو، وإدارة صحية شاملة</p>
+      <div class="hero-buttons">
+        <a href="DOWNLOAD_LINK" class="btn btn-primary">📱 Download APK</a>
+        <a href="VIDEO_LINK" class="btn btn-outline">🎬 Watch Demo</a>
+        <a href="https://github.com/YOUR_GITHUB_USERNAME/shifaa" class="btn btn-outline">💻 View Code</a>
+      </div>
+      <div class="hero-tech">
+        <span>React Native</span>
+        <span>TypeScript</span>
+        <span>GPT-4o</span>
+        <span>Expo SDK 54</span>
+        <span>Arabic NLP</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge badge-blue">About the Project</span>
+        <h2>Transforming Healthcare in Kuwait</h2>
+        <p>Shifaa bridges the gap between patients and doctors with AI-powered tools, built Arabic-first for the Kuwaiti market.</p>
+      </div>
+      <div class="about-grid fade-in">
+        <div class="about-text">
+          <h3>The Problem</h3>
+          <p>Kuwait's healthcare system faces long appointment wait times, fragmented medical records, and a lack of Arabic-first digital health tools that understand local culture.</p>
+          <h3>The Solution</h3>
+          <p>Shifaa is an all-in-one healthcare platform featuring an AI medical assistant that speaks Kuwaiti dialect, real-time doctor booking, video consultations, medication tracking, and emergency services — all designed with cultural sensitivity (Ramadan mode, halal medication guidance, prayer-time scheduling).</p>
+        </div>
+        <div>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-number">25+</span><span class="stat-label">Screens</span></div>
+            <div class="stat"><span class="stat-number">50K+</span><span class="stat-label">Lines of Code</span></div>
+            <div class="stat"><span class="stat-number">12+</span><span class="stat-label">Weeks Dev</span></div>
+            <div class="stat"><span class="stat-number">180+</span><span class="stat-label">Arabic Strings</span></div>
+            <div class="stat"><span class="stat-number">15+</span><span class="stat-label">Emergency Patterns</span></div>
+            <div class="stat"><span class="stat-number">2</span><span class="stat-label">Languages</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="section features-section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge badge-blue">Features</span>
+        <h2>Comprehensive Healthcare Suite</h2>
+        <p>Every feature designed for the Kuwaiti patient experience.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card fade-in">
+          <span class="feature-badge">AI-Powered</span>
+          <span class="feature-icon">🤖</span>
+          <h3>Dr. Shifaa — AI Medical Assistant</h3>
+          <p>GPT-4o-powered chatbot that understands Kuwaiti dialect, performs intelligent symptom analysis, and provides culturally sensitive health guidance including Ramadan-aware advice.</p>
+        </div>
+        <div class="feature-card fade-in">
+          <span class="feature-icon">📅</span>
+          <h3>Smart Appointment Booking</h3>
+          <p>Browse doctors by specialty, view real-time availability, and book in-person or video consultations — all in seconds.</p>
+        </div>
+        <div class="feature-card fade-in">
+          <span class="feature-icon">📹</span>
+          <h3>Video Consultations</h3>
+          <p>Secure telemedicine video calls with doctors, complete with in-session chat and prescription sharing.</p>
+        </div>
+        <div class="feature-card fade-in">
+          <span class="feature-icon">💊</span>
+          <h3>Medication Tracker</h3>
+          <p>Track medications with dosage reminders. Supports daily, twice daily, weekly, and as-needed schedules with adherence tracking.</p>
+        </div>
+        <div class="feature-card fade-in">
+          <span class="feature-icon">📋</span>
+          <h3>Medical Records</h3>
+          <p>Centralized storage for lab results, prescriptions, imaging, and reports. Share securely with any doctor.</p>
+        </div>
+        <div class="feature-card fade-in">
+          <span class="feature-icon">🩺</span>
+          <h3>Symptom Checker</h3>
+          <p>4-step guided wizard: select body part → symptoms → severity → get matched conditions with specialist recommendations.</p>
+        </div>
+        <div class="feature-card fade-in">
+          <span class="feature-icon">👨‍👩‍👧‍👦</span>
+          <h3>Family Health</h3>
+          <p>Manage health profiles for up to 5 family members from one account. Track medications and appointments for everyone.</p>
+        </div>
+        <div class="feature-card fade-in">
+          <span class="feature-icon">🆘</span>
+          <h3>Emergency SOS</h3>
+          <p>One-tap emergency call to 112, GPS location sharing, and nearby hospital finder. Life-saving features for critical moments.</p>
+        </div>
+        <div class="feature-card fade-in">
+          <span class="feature-icon">🔐</span>
+          <h3>Enterprise Security</h3>
+          <p>Biometric auth, encrypted storage, session timeout, brute-force protection, and XSS sanitization protect patient data.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screenshots Section -->
+  <section class="section screenshots-section" id="screenshots">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge badge-blue">Screenshots</span>
+        <h2>See It in Action</h2>
+        <p>A glimpse of the Shifaa experience.</p>
+      </div>
+      <div class="screenshots-row">
+        <div class="screenshot-item fade-in"><div class="screenshot-placeholder">🏠</div><p>Home Screen</p></div>
+        <div class="screenshot-item fade-in"><div class="screenshot-placeholder">🤖</div><p>AI Chat</p></div>
+        <div class="screenshot-item fade-in"><div class="screenshot-placeholder">👨‍⚕️</div><p>Doctor Profile</p></div>
+        <div class="screenshot-item fade-in"><div class="screenshot-placeholder">📅</div><p>Book Appointment</p></div>
+        <div class="screenshot-item fade-in"><div class="screenshot-placeholder">💊</div><p>Medications</p></div>
+      </div>
+      <p class="text-center" style="color: #64748B; margin-top: 16px; font-size: 0.85rem;">Replace placeholders with actual app screenshots</p>
+    </div>
+  </section>
+
+  <!-- Tech Stack Section -->
+  <section class="section" id="tech">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge badge-blue">Tech Stack</span>
+        <h2>Built with Modern Technology</h2>
+        <p>Production-grade architecture using industry-leading tools.</p>
+      </div>
+      <div class="tech-grid">
+        <div class="tech-card fade-in"><span class="tech-icon">⚛️</span><span class="tech-name">React Native</span><span class="tech-detail">0.81.5</span></div>
+        <div class="tech-card fade-in"><span class="tech-icon">📱</span><span class="tech-name">Expo</span><span class="tech-detail">SDK 54</span></div>
+        <div class="tech-card fade-in"><span class="tech-icon">🔷</span><span class="tech-name">TypeScript</span><span class="tech-detail">5.9</span></div>
+        <div class="tech-card fade-in"><span class="tech-icon">🧠</span><span class="tech-name">OpenAI GPT-4o</span><span class="tech-detail">Medical AI</span></div>
+        <div class="tech-card fade-in"><span class="tech-icon">🐻</span><span class="tech-name">Zustand</span><span class="tech-detail">State Mgmt</span></div>
+        <div class="tech-card fade-in"><span class="tech-icon">🧭</span><span class="tech-name">React Navigation</span><span class="tech-detail">v7</span></div>
+        <div class="tech-card fade-in"><span class="tech-icon">🔐</span><span class="tech-name">Secure Store</span><span class="tech-detail">Encryption</span></div>
+        <div class="tech-card fade-in"><span class="tech-icon">🌐</span><span class="tech-name">Arabic NLP</span><span class="tech-detail">Custom</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section cta-section" id="download">
+    <div class="container">
+      <h2>Try Shifaa Today</h2>
+      <p>Download the app, watch the demo, or explore the source code.</p>
+      <div class="cta-buttons">
+        <a href="DOWNLOAD_LINK" class="btn btn-primary">📱 Download APK</a>
+        <a href="VIDEO_LINK" class="btn btn-outline">🎬 Watch Demo</a>
+        <a href="https://github.com/YOUR_GITHUB_USERNAME/shifaa" class="btn btn-outline">💻 GitHub Repo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge badge-blue">Contact</span>
+        <h2>Let's Connect</h2>
+        <p>Interested in this project? I'd love to chat.</p>
+      </div>
+      <div class="contact-grid">
+        <a href="mailto:YOUR_EMAIL" class="contact-card fade-in">
+          <span class="contact-icon">📧</span>
+          <span class="contact-label">Email</span>
+          <span class="contact-value">your.email@example.com</span>
+        </a>
+        <a href="https://linkedin.com/in/YOUR_LINKEDIN" class="contact-card fade-in" target="_blank">
+          <span class="contact-icon">💼</span>
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">linkedin.com/in/YOUR_LINKEDIN</span>
+        </a>
+        <a href="https://github.com/YOUR_GITHUB_USERNAME" class="contact-card fade-in" target="_blank">
+          <span class="contact-icon">🐙</span>
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">github.com/YOUR_GITHUB_USERNAME</span>
+        </a>
+        <div class="contact-card fade-in">
+          <span class="contact-icon">📍</span>
+          <span class="contact-label">Location</span>
+          <span class="contact-value">Kuwait</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Built with ❤️ in Kuwait 🇰🇼 — <a href="https://github.com/YOUR_GITHUB_USERNAME/shifaa">Shifaa</a> &copy; 2026 [Your Name]</p>
+  </footer>
+
+  <!-- Scroll Animations -->
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
